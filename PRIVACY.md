@@ -1,0 +1,40 @@
+# Privacy policy of the MeWant button
+
+Last changed: December 28, 2026
+
+The MeWant button is a browser extension with one purpose: to add the item you're looking at in a shop to a gift list on your own MeWant site.
+
+## What it reads, and when
+
+It reads a page only when you press the button, and only the page in front of you. It looks for the item's name, price, link and picture address. It doesn't follow what you browse, and it has no access to your other tabs or your history.
+
+## Where that goes
+
+When you press **Add to MeWant** or **Open the full form**, the button sends the item's name, price, link and picture address, and what you typed in the pop-up, to the MeWant site whose address you entered. It sends them to nobody else. The connection is encrypted, unless your MeWant runs on your own computer.
+
+Whoever runs that MeWant site looks after what is kept there. You can change or delete your gifts on the site. The makers of this extension receive nothing and can't see your gifts.
+
+The pop-up also shows the item's picture, which your browser gets from the shop whose page you have open.
+
+## What it keeps in your browser
+
+- The address of your MeWant site.
+- The number of the list you used last.
+- Whether you're practising.
+
+Nothing else is kept, and none of this is sent to the makers. Press **Forget this address** on the button's own page, or remove the extension, to delete it.
+
+When the pop-up opens, it asks your MeWant site for the names of the lists you can add to. It forgets them when it closes. Your browser signs you in to MeWant as usual. The button never sees your password or your cookies.
+
+## What it never does
+
+- It has no advertising, analytics or tracking.
+- It doesn't sell your data, or use or transfer it for anything but adding the gift you chose.
+- It doesn't use or transfer your data to judge your creditworthiness or for lending.
+- Nobody reads your data. It never reaches the makers.
+
+The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
+
+## Changes and questions
+
+If this policy changes, the new version appears here with a new date. For a question, open an issue where you found this page.
