@@ -22,7 +22,7 @@ The pop-up also shows the item's picture, which your browser gets from the shop 
 - The number of the list you used last.
 - Whether you're practising.
 
-Nothing else is kept, and none of this is sent to the makers. Press **Forget this address** on the button's own page, or remove the extension, to delete it.
+Nothing else is kept, and none of this is sent to the makers. Press **Forget this address** or **Stop practising** on the button's own page, or remove the extension, to delete it.
 
 When the pop-up opens, it asks your MeWant site for the names of the lists you can add to. It forgets them when it closes. Your browser signs you in to MeWant as usual. The button never sees your password or your cookies.
 
