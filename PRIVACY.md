@@ -21,10 +21,11 @@ The pop-up also shows the item's picture, which your browser gets from the shop 
 - The address of your MeWant site.
 - The number of the list you used last.
 - Whether you're practising.
+- What your MeWant site says about where shops keep an item's name, price, picture, size and colour, and the site's public key, which shows that this came from your site.
 
 Nothing else is kept, and none of this is sent to the makers. Press **Forget this address** or **Stop practising** on the button's own page, or remove the extension, to delete it.
 
-When the pop-up opens, it asks your MeWant site for the names of the lists you can add to. It forgets them when it closes. Your browser signs you in to MeWant as usual. The button never sees your password or your cookies.
+When the pop-up opens, it asks your MeWant site for the names of the lists you can add to. It forgets them when it closes. It also asks if there's anything new about reading shops. It gets that for all shops at once, and never says which shop you're looking at. Your browser signs you in to MeWant as usual. The button never sees your password or your cookies.
 
 ## What it never does
 
