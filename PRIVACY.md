@@ -1,16 +1,16 @@
 # Privacy policy of the MeWant button
 
-Last changed: December 28, 2026
+Last changed: December 29, 2026
 
 The MeWant button is a browser extension with one purpose: to add the item you're looking at in a shop to a gift list on your own MeWant site.
 
 ## What it reads, and when
 
-It reads a page only when you press the button, and only the page in front of you. It looks for the item's name, price, link and picture address. It doesn't follow what you browse, and it has no access to your other tabs or your history.
+It reads a page only when you press the button, and only the page in front of you. It looks for the item's name, price, link and picture address, and the size and colour chosen there. It leaves out parts of the link that look like tracking, a sign-in code or an email address, and shows you the rest before you add the gift. It doesn't follow what you browse, and it has no access to your other tabs or your history.
 
 ## Where that goes
 
-When you press **Add to MeWant** or **Open the full form**, the button sends the item's name, price, link and picture address, and what you typed in the pop-up, to the MeWant site whose address you entered. It sends them to nobody else. The connection is encrypted, unless your MeWant runs on your own computer.
+When you press **Add to MeWant** or **Open the full form**, the button sends the item's name, price, link and picture address, and what is in the pop-up's boxes, such as the size, colour and note, to the MeWant site whose address you entered. It sends them to nobody else. The connection is encrypted, unless your MeWant runs on your own computer.
 
 Whoever runs that MeWant site looks after what is kept there. You can change or delete your gifts on the site. The makers of this extension receive nothing and can't see your gifts.
 
