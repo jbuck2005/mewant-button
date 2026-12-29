@@ -19,7 +19,6 @@ The pop-up also shows the item's picture, which your browser gets from the shop 
 ## What it keeps in your browser
 
 - The address of your MeWant site.
-- The number of the list you used last.
 - Whether you're practising.
 - What your MeWant site says about where shops keep an item's name, price, picture, size and colour, and the site's public key, which shows that this came from your site.
 
