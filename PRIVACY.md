@@ -1,8 +1,8 @@
-# Privacy policy of the MeWant button
+# Privacy policy of the MeWant extension
 
 Last changed: December 29, 2026
 
-The MeWant button is a browser extension with one purpose: to add the item you're looking at in a shop to a gift list on your own MeWant site.
+MeWant is a browser extension with one purpose: to add the item you're looking at in a shop to a gift list on your own MeWant site.
 
 ## What it reads, and when
 
