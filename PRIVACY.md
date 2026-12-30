@@ -1,12 +1,12 @@
 # Privacy policy of the MeWant extension
 
-Last changed: December 29, 2026
+Last changed: December 30, 2026
 
 MeWant is a browser extension with one purpose: to add the item you're looking at in a shop to a gift list on your own MeWant site.
 
 ## What it reads, and when
 
-It reads a page only when you press the button, and only the page in front of you. It looks for the item's name, price, link and picture address, and the size and colour chosen there. It leaves out parts of the link that look like tracking, a sign-in code or an email address, and shows you the rest before you add the gift. It doesn't follow what you browse, and it has no access to your other tabs or your history.
+It reads a page only when you press the button, and only the page in front of you. It looks for the item's name, price, link and picture address, and the size and colour chosen there. It leaves out parts of the link that look like tracking, a sign-in code or an email address, and shows you the rest before you add the gift. Until it knows where your MeWant is, it only looks if the page is a MeWant, so that it can offer you that address. It doesn't follow what you browse, and it has no access to your other tabs or your history.
 
 ## Where that goes
 
